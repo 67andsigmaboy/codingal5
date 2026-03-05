@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<body>
+    <p>click the button to get a time based greeating:</p>
+    <button style="background-color: greenyellow;" onclick="myfunction()">try it</button>
+    <p id="demo"></p>
+    <p id="greet"></p>
+    <script>
+    function myfunction() {
+        var greeting;
+        var d = new Date().getHours();
+        if (d < 12) {
+            greeting = "Good brainrod!";
+        } else if (d < 18) {
+            greeting = "Good news!";
+        } else {
+            greeting = "Good bye!";
+        }
+        document.body.style.backgroundColor = "orange";
+        document.getElementById("demo").innerHTML ="Current Hour is :" + d;
+        document.getElementById("greet").innerHTML = greeting;
+    }
+    </script>
+</body>
